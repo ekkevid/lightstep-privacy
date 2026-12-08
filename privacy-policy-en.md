@@ -5,7 +5,7 @@ lang: en
 
 # Lightstep: Privacy Policy
 
-Effective: 7 December 2026. Version 0.1 (beta). In-app consent version `2026-12-06.1`.
+Effective: 8 December 2026. Version 0.1 (beta). In-app consent version `2026-12-06.1`.
 
 ## Who we are
 
@@ -37,7 +37,10 @@ content of your notes. No account is needed.
    - request counters against abuse: a hashed install ID and a hashed IP address (the IP is hashed with a
      secret salt that changes every day), each in an hourly window;
    - the Apple App Attest key ID and public key, to check that requests come from the real app;
-   - technical logs without content: status, duration, sizes, error codes.
+   - technical logs without content: status, duration, sizes, error codes;
+   - my host Supabase's own network logs for each request: time, status, duration, the app and iOS
+     version (user-agent) and, at network level, possibly the IP address. No note content (audio or text)
+     reaches them. They are kept for up to 30 days.
 
 ## Sensitive information
 

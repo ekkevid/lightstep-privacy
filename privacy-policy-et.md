@@ -5,7 +5,7 @@ lang: et
 
 # Lightstep: privaatsuspoliitika
 
-Kehtib alates: 07.12.2026. Versioon 0.1 (beeta). Äpi nõusolekuversioon `2026-12-06.1`.
+Kehtib alates: 08.12.2026. Versioon 0.1 (beeta). Äpi nõusolekuversioon `2026-12-06.1`.
 
 ## Kes me oleme
 
@@ -39,7 +39,10 @@ sinu märkmete sisu ei salvesta ega logi. Kontot pole vaja.
    - päringuloendureid kuritarvituse vältimiseks: räsitud paigaldus-ID ja räsitud IP-aadress (IP räsitakse
      koos iga päev vahetuva salajase soolaga), igaüks tunniaknas;
    - Apple'i App Attesti võtme ID-d ja avalikku võtit, et kontrollida, et päring tuleb päris äpist;
-   - tehnilisi logisid ilma sisuta: olek, kestus, suurused, veakoodid.
+   - tehnilisi logisid ilma sisuta: olek, kestus, suurused, veakoodid;
+   - hostimisteenuse Supabase'i enda võrgulogisid iga päringu kohta: aeg, olek, kestus, äpi ja iOS-i
+     versioon (user-agent) ning võrgu tasandil võib-olla IP-aadress. Märkmete sisu (heli ega tekst) neisse
+     ei jõua. Neid hoitakse kuni 30 päeva.
 
 ## Tundlik info
 
