@@ -5,7 +5,7 @@ lang: et
 
 # Lightstep: privaatsuspoliitika
 
-Kehtib alates: 08.12.2026. Versioon 0.1 (beeta). Äpi nõusolekuversioon `2026-12-06.1`.
+Kehtib alates: 13.12.2026. Versioon 0.1 (beeta). Äpi nõusolekuversioon `2026-12-06.1`.
 
 ## Kes me oleme
 
@@ -33,8 +33,8 @@ sinu märkmete sisu ei salvesta ega logi. Kontot pole vaja.
 4. **Telefonis.** Märkmed, salvestused, sinu sõnad, kohad, isikupärastamise vastused, "Täna olen" ja
    äpi õpitud harjumused on ainult sinu telefonis. Neid ei saadeta minu serverisse ega ühelegi
    tehisintellektile. iCloudi sünkroonimist äpp praegu ei kasuta; telefoni enda varukoopia võib äpi
-   andmed sisaldada vastavalt sinu iCloudi seadetele. Asukohta kasutatakse ainult telefonis kohapõhiste
-   meeldetuletuste jaoks.
+   andmed sisaldada vastavalt sinu iCloudi seadetele. Asukohta kasutatakse ainult telefonis, et leida
+   kohti sinu lähedal. Kohale jõudmise meeldetuletus tuleb hilisemas versioonis.
 5. **Minu serveris** hoitakse ainult:
    - päringuloendureid kuritarvituse vältimiseks: räsitud paigaldus-ID ja räsitud IP-aadress (IP räsitakse
      koos iga päev vahetuva salajase soolaga), igaüks tunniaknas;

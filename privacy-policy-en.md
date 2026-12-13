@@ -5,7 +5,7 @@ lang: en
 
 # Lightstep: Privacy Policy
 
-Effective: 8 December 2026. Version 0.1 (beta). In-app consent version `2026-12-06.1`.
+Effective: 13 December 2026. Version 0.1 (beta). In-app consent version `2026-12-06.1`.
 
 ## Who we are
 
@@ -32,7 +32,8 @@ content of your notes. No account is needed.
 4. **On your phone.** Notes, recordings, your words, places, personalisation answers, "Today I am" and the
    patterns the app learns stay on your phone only. They are never sent to my server or to any AI. The app
    does not use iCloud sync today; your phone's own backup may include app data, depending on your iCloud
-   settings. Location is used on the phone only, for place-based reminders.
+   settings. Location is used on the phone only, to find places near you. Reminders on arrival come in a
+   later version.
 5. **On my server** I keep only:
    - request counters against abuse: a hashed install ID and a hashed IP address (the IP is hashed with a
      secret salt that changes every day), each in an hourly window;
