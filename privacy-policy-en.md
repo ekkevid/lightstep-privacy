@@ -5,7 +5,7 @@ lang: en
 
 # Lightstep: Privacy Policy
 
-Effective: 13 December 2026. Version 0.1 (beta). In-app consent version `2026-12-06.1`.
+Effective: 13 December 2026. Version 0.2 (beta). In-app consent version `2026-12-13.1`.
 
 ## Who we are
 
@@ -15,7 +15,8 @@ Questions and requests: lightstep.support@gmail.com. I am the controller of your
 ## In short
 
 Your notes are on your phone. When you record a voice note or type text, and you have allowed it, it is
-sent to AI services that turn speech into text and sort your thoughts. My server does not store or log the
+sent to AI services that turn speech into text and sort your thoughts. When you ask, AI splits one item
+into small steps. My server does not store or log the
 content of your notes. No account is needed.
 
 ## What happens to your data
@@ -26,8 +27,16 @@ content of your notes. No account is needed.
 2. **Sorting.** The text passes through my server to Anthropic's AI (Claude), which sorts it into to-dos,
    shopping, notes and ideas and finds dates. If the comparison is allowed and the two services heard
    different words, the second text goes to sorting too. My server does not store the text.
-3. **Support flag.** If sorting finds thoughts of self-harm or danger to oneself in a note, the app gets
-   one flag for it and shows support contacts. The flag stays on your phone only. It is not an assessment
+
+   **2b. Splitting into steps.** When you tap "Split into small steps" on an item, its title and notes pass
+   through my server to Anthropic's AI (Claude), which suggests a few small steps. The item's kind and the
+   app's language go along, nothing else: no recording, no words of yours and no personalisation answers.
+   This happens only when you tap, and only if you have allowed processing in the cloud; never
+   automatically, also not for items you added by hand. The steps stay on your phone. My server does not
+   store the title, the notes or the steps.
+3. **Support flag.** If sorting or splitting into steps finds thoughts of self-harm or danger to oneself
+   in the text, the app gets one flag for it and shows support contacts; when splitting, no steps are
+   added then. The flag stays on your phone only. It is not an assessment
    or a diagnosis.
 4. **On your phone.** Notes, recordings, your words, places, personalisation answers, "Today I am" and the
    patterns the app learns stay on your phone only. They are never sent to my server or to any AI. The app
@@ -66,7 +75,7 @@ nothing is sent to the cloud, including notes that were waiting; your notes stay
 |---|---|---|
 | Supabase | server and database | database in Frankfurt; the server functions run in the Supabase region nearest to you |
 | OpenAI Ireland Ltd | speech-to-text | USA / global |
-| Anthropic Ireland, Limited | sorting | USA / global |
+| Anthropic Ireland, Limited | sorting; splitting into steps when you tap | USA / global |
 | ElevenLabs | speech-to-text comparison, only with separate consent, until 31.01.2027 | USA |
 | Apple | TestFlight and App Store, under Apple's own terms | — |
 

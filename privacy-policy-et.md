@@ -5,7 +5,7 @@ lang: et
 
 # Lightstep: privaatsuspoliitika
 
-Kehtib alates: 13.12.2026. Versioon 0.1 (beeta). Äpi nõusolekuversioon `2026-12-06.1`.
+Kehtib alates: 13.12.2026. Versioon 0.2 (beeta). Äpi nõusolekuversioon `2026-12-13.1`.
 
 ## Kes me oleme
 
@@ -15,7 +15,8 @@ lightstep.support@gmail.com. Mina olen sinu andmete vastutav töötleja.
 ## Lühidalt
 
 Sinu märkmed on sinu telefonis. Kui salvestad häälmärkme või kirjutad teksti ja oled selleks loa andnud,
-saadetakse see tehisintellekti teenustele, mis teevad heli tekstiks ja sorteerivad mõtted. Minu server
+saadetakse see tehisintellekti teenustele, mis teevad heli tekstiks ja sorteerivad mõtted. Kui palud, jagab
+tehisintellekt ühe asja väikesteks sammudeks. Minu server
 sinu märkmete sisu ei salvesta ega logi. Kontot pole vaja.
 
 ## Mida äpp sinu andmetega teeb
@@ -27,8 +28,16 @@ sinu märkmete sisu ei salvesta ega logi. Kontot pole vaja.
    selle toimetusteks, ostudeks, märkmeteks ja ideedeks ning leiab kuupäevad. Kui võrdlus on lubatud ja
    kaks kõnetuvastust said erineva teksti, läheb sorteerimisele kaasa ka teine tekst. Minu server teksti
    ei salvesta.
-3. **Toetuse märge.** Kui sorteerimine leiab märkmest mõtteid endale haiget teha või ohtu iseendale, saab
-   äpp selle kohta ühe märke ja näitab abikontakte. See märge jääb ainult sinu telefoni. See ei ole
+
+   **2b. Sammudeks jagamine.** Kui puudutad asja juures „Jaga väikesteks sammudeks“, liigub selle asja
+   pealkiri ja lisainfo minu serveri kaudu Anthropicu tehisintellektile (Claude), mis pakub välja mõned
+   väikesed sammud. Kaasa lähevad ka asja liik ja äpi keel, muud mitte: ei salvestust, sinu sõnu ega
+   isikupärastamise vastuseid. See juhtub ainult sinu puudutusel ja ainult siis, kui oled lubanud märkmeid
+   pilves töödelda, mitte kunagi automaatselt, ka mitte käsitsi lisatud asjadega. Sammud jäävad sinu
+   telefoni. Minu server pealkirja, lisainfot ega samme ei salvesta.
+3. **Toetuse märge.** Kui sorteerimine või sammudeks jagamine leiab tekstist mõtteid endale haiget teha
+   või ohtu iseendale, saab äpp selle kohta ühe märke ja näitab abikontakte; sammudeks jagamisel samme siis
+   ei lisata. See märge jääb ainult sinu telefoni. See ei ole
    hinnang ega diagnoos.
 4. **Telefonis.** Märkmed, salvestused, sinu sõnad, kohad, isikupärastamise vastused, "Täna olen" ja
    äpi õpitud harjumused on ainult sinu telefonis. Neid ei saadeta minu serverisse ega ühelegi
@@ -66,7 +75,7 @@ Pärast seda äpp midagi pilve ei saada, ka mitte varem ootele jäänud märkmei
 |---|---|---|
 | Supabase | server ja andmebaas | andmebaas Frankfurdis; serverifunktsioonid käivad sinule lähimas Supabase'i piirkonnas |
 | OpenAI Ireland Ltd | kõnetuvastus | USA / globaalne |
-| Anthropic Ireland, Limited | sorteerimine | USA / globaalne |
+| Anthropic Ireland, Limited | sorteerimine; sammudeks jagamine sinu puudutusel | USA / globaalne |
 | ElevenLabs | kõnetuvastuse võrdlus, ainult eraldi nõusolekul kuni 31.01.2027 | USA |
 | Apple | TestFlight ja App Store, Apple'i enda tingimuste järgi | — |
 
