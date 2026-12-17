@@ -5,7 +5,7 @@ lang: en
 
 # Lightstep: Privacy Policy
 
-Effective: 13 December 2026. Version 0.2 (beta). In-app consent version `2026-12-13.1`.
+Effective: 18 December 2026. Version 0.3 (beta). In-app consent version `2026-12-13.1`.
 
 ## Who we are
 
@@ -87,6 +87,10 @@ turned off for our ElevenLabs account.
 ## How long data is kept
 
 - **On your phone:** until you delete it (Settings › Privacy › Delete all data) or remove the app.
+  Done tasks and shopping are deleted by themselves 7 days after they were ticked off, tasks with their
+  steps. You can change this: Settings › Keep done tasks (7 days, 30 days or Don't delete). A voice note
+  or text is deleted together with the last item made from it. A voice note or text that no items have
+  been made from yet stays visible in the All view until you delete it.
 - **On my server:**
   - request counters (hashed install ID and hashed IP): up to 2 hours; the beta's daily total, which holds
     no ID or IP: up to 2 days;

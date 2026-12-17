@@ -5,7 +5,7 @@ lang: et
 
 # Lightstep: privaatsuspoliitika
 
-Kehtib alates: 13.12.2026. Versioon 0.2 (beeta). Äpi nõusolekuversioon `2026-12-13.1`.
+Kehtib alates: 18.12.2026. Versioon 0.3 (beeta). Äpi nõusolekuversioon `2026-12-13.1`.
 
 ## Kes me oleme
 
@@ -87,6 +87,10 @@ treenimine meie kontol välja lülitatud.
 ## Kui kaua andmeid hoitakse
 
 - **Telefonis:** kuni sa need kustutad (Seaded › Privaatsus › Kustuta kõik andmed) või äpi eemaldad.
+  Tehtud ülesanded ja ostud kustuvad ise 7 päeva pärast tegemist, ülesanded koos sammudega. Aega saad
+  muuta: Seaded › Hoia tehtud (7 päeva, 30 päeva või Ei kustuta). Häälmärge või tekst kustub koos
+  viimase asjaga, mis sellest tehti. Häälmärge või tekst, millest asju veel pole tehtud, jääb nähtavale
+  vaates Kõik, kuni sa selle kustutad.
 - **Minu serveris:**
   - päringuloendurid (räsitud paigaldus-ID ja räsitud IP): kuni 2 tundi; beeta päevane koguloendur, milles
     pole ühtegi ID-d ega IP-d: kuni 2 päeva;
